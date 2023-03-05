@@ -1,0 +1,2 @@
+Developed for B.E. CSE, semester-6 mini-project
+Developed by [@Dhu2804](https://github.com/Dhu2804), [@roshan-lal-dia](https://github.com/roshan-lal-dia), [@Aanimoncy](https://github.com/Aanimoncy), [@Ajincy](https://github.com/Ajincy) 
